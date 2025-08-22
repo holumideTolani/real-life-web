@@ -1,0 +1,375 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+.hamburger{
+    display: none;
+    color: purple;
+    font-size: 28px;
+    cursor: pointer;
+}
+.navbar{
+    background: #b5bac2;
+    color: #fff;
+    height: 60px;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+}
+.logo{
+    font-size: x-large;
+    font-weight: bold;
+    color: purple;
+    cursor: pointer;
+}
+.navbar .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+ul {
+    list-style-type: none;
+}
+.navbar ul {
+    /* display: flex; */
+}
+.nav{
+    display: flex;
+
+}
+.nav a{
+    color: #333;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+ .nav a:hover{
+    color: lightblue;
+}
+.navbar ul li{
+    margin-left: 20px;
+} 
+
+/*Header Section*/
+.Header{
+    background: linear-gradient(0deg, purple, grey );
+    /* height: 300px; */
+    max-height: 100%;
+}
+
+.Header .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+}
+.cont{
+    margin: 40px 30px;
+    text-align: center;
+    color: white;
+    line-height: 1.3;
+  
+}
+.cont h3{
+    padding-bottom: 10px;
+    font-weight: 200;
+} 
+.cont h1{
+    padding-top: 5px;
+    font-weight: bold;
+}
+.cont button {
+    margin-top: 30px ;
+      padding: 10px;
+      border-radius: 5px;
+      border: none;
+      font-weight: 100;
+      background: linear-gradient( to right,#b5bac2);
+      transform: 0.3s ease;
+}
+.cont button:hover{
+    background: white;
+    color: purple;;
+}
+
+/*Section*/
+.section{
+    background: #d4d0d0;
+    padding: 40px 0;
+    text-align: center;
+}
+.feature-heading{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 25px;
+    color: purple;
+}
+.feature-container{
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.feature-image img{
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-bottom: 30px;
+}
+.feature-content{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.feature-btn button{
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.feature-btn button:hover{
+    background: blueviolet;
+    color: #fff;
+}
+
+
+/*feature*/
+.featured{
+    margin: 20px 0;
+    height: 100%    ;
+    max-height: 100%;
+}
+.feature-me h4{
+    text-align: center;
+     font-size: x-large;
+     color: purple;
+     font-weight: bold;
+}
+ .flex-feature{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 40px 0;
+}
+.flex-card {
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: calc(33.33% - 20px);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.flex-card img{
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    height: 200px;
+    object-fit: cover;
+}
+.flex-card .button{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+.flex-card button{
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.flex-card button:hover{
+    background: blue;
+    color: #fff;
+}
+
+
+
+/*Contact*/
+.contact{
+    background: linear-gradient(0deg, purple, grey );
+    max-height: 100%;
+    height: 100vh;
+   
+}
+.reg-work{
+    text-align: center;
+    color: #fff;
+    padding: 20px 0;
+    line-height: 1.5em;
+}
+.reg-work h4{
+    font-size: 28px; 
+    padding-bottom: 10px; 
+}
+.contact-info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+form{
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.row{
+    display: flex;
+    gap: 10px;
+}
+.input-group{
+    position: relative;
+    flex: 1;
+}
+label{
+    position: absolute;
+    font-size: 12px;
+    pointer-events: none;
+
+}
+input, textarea{
+    width: 100%;
+    padding: 15px 10px 5px 10px;
+    border-radius: 5px;
+    border: 1px solid;
+    font-size: 14px;
+    box-sizing: 100px;
+}
+textarea{
+    resize: vertical;
+    min-height: 100px;
+}
+.last-btn button{
+    padding: 12px;
+    width: 100%;
+    border: none;
+    background: blueviolet;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.last-btn button:hover{
+    background: #000;
+    color: white;
+}
+
+/*footer*/
+footer{
+     background: #b5bac2;
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 20px 0;
+    clear: both;
+}
+
+@media (max-width:768px) {
+    .hamburger{
+        display: block;
+        color: #fff;
+        /* height: 60px; */
+    }
+    .nav{
+        display:none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 50%;
+        padding-top: 0px;
+        line-height: 3rem;
+        z-index: 1000;
+        background: #b5bac2;
+        height: 100%x;
+        width: 100%;
+
+       
+    }
+    .nav.show{
+        display: flex;
+    }
+    .contact{
+        height: 105vh;
+    }
+    .Header .container{
+    background: linear-gradient(0deg, purple, grey );
+    height: 100vh;
+
+}
+.cont h3{
+    margin-top: 70px;
+    font-weight: 200;
+} 
+
+    .feature-container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .feature-btn{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-left: 40px
+    }
+     .flex-feature{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+     }
+    .flex-card {
+        border-radius: 5px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        width: calc(100% - 20px);
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+}
+
+/* .flex-card img{
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    height: 200px;
+    object-fit: cover;
+}
+.flex-card .button{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+.flex-card button{
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.flex-card button:hover{
+    background: blue;
+    color: #fff;
+} */
+}
